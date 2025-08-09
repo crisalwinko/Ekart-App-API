@@ -1,0 +1,213 @@
+C:\Ekart_api\EkartAPI\bin\EkartAPI.dll.config
+C:\Ekart_api\EkartAPI\bin\EkartAPI.dll
+C:\Ekart_api\EkartAPI\bin\EkartAPI.pdb
+C:\Ekart_api\EkartAPI\bin\roslyn\csc.exe
+C:\Ekart_api\EkartAPI\bin\roslyn\csc.exe.config
+C:\Ekart_api\EkartAPI\bin\roslyn\csc.rsp
+C:\Ekart_api\EkartAPI\bin\roslyn\csi.exe
+C:\Ekart_api\EkartAPI\bin\roslyn\csi.exe.config
+C:\Ekart_api\EkartAPI\bin\roslyn\csi.rsp
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Ekart_api\EkartAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.AppContext.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Collections.Immutable.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Console.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Globalization.Calendars.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.IO.Compression.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.IO.FileSystem.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Net.Http.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Net.Sockets.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Reflection.Metadata.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.ValueTuple.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Xml.XPath.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Ekart_api\EkartAPI\bin\roslyn\vbc.exe
+C:\Ekart_api\EkartAPI\bin\roslyn\vbc.exe.config
+C:\Ekart_api\EkartAPI\bin\roslyn\vbc.rsp
+C:\Ekart_api\EkartAPI\bin\roslyn\VBCSCompiler.exe
+C:\Ekart_api\EkartAPI\bin\roslyn\VBCSCompiler.exe.config
+C:\Ekart_api\EkartAPI\bin\Antlr3.Runtime.dll
+C:\Ekart_api\EkartAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Ekart_api\EkartAPI\bin\Microsoft.Web.Infrastructure.dll
+C:\Ekart_api\EkartAPI\bin\Newtonsoft.Json.dll
+C:\Ekart_api\EkartAPI\bin\System.Net.Http.Formatting.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.Helpers.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.Http.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.Http.WebHost.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.Mvc.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.Optimization.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.Razor.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.WebPages.Deployment.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.WebPages.dll
+C:\Ekart_api\EkartAPI\bin\System.Web.WebPages.Razor.dll
+C:\Ekart_api\EkartAPI\bin\WebGrease.dll
+C:\Ekart_api\EkartAPI\bin\Newtonsoft.Json.xml
+C:\Ekart_api\EkartAPI\bin\System.Net.Http.Formatting.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.Helpers.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.Http.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.Http.WebHost.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.Mvc.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.Optimization.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.Razor.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.WebPages.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.WebPages.Deployment.xml
+C:\Ekart_api\EkartAPI\bin\System.Web.WebPages.Razor.xml
+C:\Ekart_api\EkartAPI\bin\Antlr3.Runtime.pdb
+C:\Ekart_api\EkartAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Ekart_api\EkartAPI\obj\Debug\EkartAPI.csproj.AssemblyReference.cache
+C:\Ekart_api\EkartAPI\obj\Debug\EkartAPI.csproj.CoreCompileInputs.cache
+C:\Ekart_api\EkartAPI\obj\Debug\EkartAPI.csproj.CopyComplete
+C:\Ekart_api\EkartAPI\obj\Debug\EkartAPI.dll
+C:\Ekart_api\EkartAPI\obj\Debug\EkartAPI.pdb
+C:\My Product\EkartAPI\bin\EkartAPI.dll.config
+C:\My Product\EkartAPI\bin\EkartAPI.dll
+C:\My Product\EkartAPI\bin\EkartAPI.pdb
+C:\My Product\EkartAPI\bin\roslyn\csc.exe
+C:\My Product\EkartAPI\bin\roslyn\csc.exe.config
+C:\My Product\EkartAPI\bin\roslyn\csc.rsp
+C:\My Product\EkartAPI\bin\roslyn\csi.exe
+C:\My Product\EkartAPI\bin\roslyn\csi.exe.config
+C:\My Product\EkartAPI\bin\roslyn\csi.rsp
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.Managed.Core.targets
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\My Product\EkartAPI\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\My Product\EkartAPI\bin\roslyn\System.AppContext.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Collections.Immutable.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Console.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Globalization.Calendars.dll
+C:\My Product\EkartAPI\bin\roslyn\System.IO.Compression.dll
+C:\My Product\EkartAPI\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\My Product\EkartAPI\bin\roslyn\System.IO.FileSystem.dll
+C:\My Product\EkartAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Net.Http.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Net.Sockets.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Reflection.Metadata.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\My Product\EkartAPI\bin\roslyn\System.ValueTuple.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Xml.XmlDocument.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Xml.XPath.dll
+C:\My Product\EkartAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\My Product\EkartAPI\bin\roslyn\vbc.exe
+C:\My Product\EkartAPI\bin\roslyn\vbc.exe.config
+C:\My Product\EkartAPI\bin\roslyn\vbc.rsp
+C:\My Product\EkartAPI\bin\roslyn\VBCSCompiler.exe
+C:\My Product\EkartAPI\bin\roslyn\VBCSCompiler.exe.config
+C:\My Product\EkartAPI\bin\Antlr3.Runtime.dll
+C:\My Product\EkartAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\My Product\EkartAPI\bin\Microsoft.Web.Infrastructure.dll
+C:\My Product\EkartAPI\bin\Newtonsoft.Json.Bson.dll
+C:\My Product\EkartAPI\bin\Newtonsoft.Json.dll
+C:\My Product\EkartAPI\bin\System.Buffers.dll
+C:\My Product\EkartAPI\bin\System.Memory.dll
+C:\My Product\EkartAPI\bin\System.Net.Http.Formatting.dll
+C:\My Product\EkartAPI\bin\System.Numerics.Vectors.dll
+C:\My Product\EkartAPI\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\My Product\EkartAPI\bin\System.Threading.Tasks.Extensions.dll
+C:\My Product\EkartAPI\bin\System.Web.Cors.dll
+C:\My Product\EkartAPI\bin\System.Web.Helpers.dll
+C:\My Product\EkartAPI\bin\System.Web.Http.Cors.dll
+C:\My Product\EkartAPI\bin\System.Web.Http.dll
+C:\My Product\EkartAPI\bin\System.Web.Http.WebHost.dll
+C:\My Product\EkartAPI\bin\System.Web.Mvc.dll
+C:\My Product\EkartAPI\bin\System.Web.Optimization.dll
+C:\My Product\EkartAPI\bin\System.Web.Razor.dll
+C:\My Product\EkartAPI\bin\System.Web.WebPages.Deployment.dll
+C:\My Product\EkartAPI\bin\System.Web.WebPages.dll
+C:\My Product\EkartAPI\bin\System.Web.WebPages.Razor.dll
+C:\My Product\EkartAPI\bin\WebGrease.dll
+C:\My Product\EkartAPI\bin\Newtonsoft.Json.xml
+C:\My Product\EkartAPI\bin\Newtonsoft.Json.Bson.pdb
+C:\My Product\EkartAPI\bin\Newtonsoft.Json.Bson.xml
+C:\My Product\EkartAPI\bin\System.Buffers.xml
+C:\My Product\EkartAPI\bin\System.Memory.xml
+C:\My Product\EkartAPI\bin\System.Net.Http.Formatting.xml
+C:\My Product\EkartAPI\bin\System.Numerics.Vectors.xml
+C:\My Product\EkartAPI\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\My Product\EkartAPI\bin\System.Threading.Tasks.Extensions.xml
+C:\My Product\EkartAPI\bin\System.Web.Helpers.xml
+C:\My Product\EkartAPI\bin\System.Web.Http.xml
+C:\My Product\EkartAPI\bin\System.Web.Http.Cors.xml
+C:\My Product\EkartAPI\bin\System.Web.Http.WebHost.xml
+C:\My Product\EkartAPI\bin\System.Web.Mvc.xml
+C:\My Product\EkartAPI\bin\System.Web.Razor.xml
+C:\My Product\EkartAPI\bin\System.Web.WebPages.xml
+C:\My Product\EkartAPI\bin\System.Web.WebPages.Deployment.xml
+C:\My Product\EkartAPI\bin\System.Web.WebPages.Razor.xml
+C:\My Product\EkartAPI\bin\System.Web.Optimization.xml
+C:\My Product\EkartAPI\bin\Antlr3.Runtime.pdb
+C:\My Product\EkartAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\My Product\EkartAPI\obj\Debug\EkartAPI.csproj.CoreCompileInputs.cache
+C:\My Product\EkartAPI\obj\Debug\EkartAPI.csproj.CopyComplete
+C:\My Product\EkartAPI\obj\Debug\EkartAPI.dll
+C:\My Product\EkartAPI\obj\Debug\EkartAPI.pdb
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.Logging.dll
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.Tokens.dll
+C:\My Product\EkartAPI\bin\Microsoft.Owin.dll
+C:\My Product\EkartAPI\bin\Microsoft.Owin.Security.Cookies.dll
+C:\My Product\EkartAPI\bin\Microsoft.Owin.Security.dll
+C:\My Product\EkartAPI\bin\Microsoft.Owin.Security.Jwt.dll
+C:\My Product\EkartAPI\bin\Microsoft.Owin.Security.OAuth.dll
+C:\My Product\EkartAPI\bin\Owin.dll
+C:\My Product\EkartAPI\bin\System.IdentityModel.Tokens.Jwt.dll
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.JsonWebTokens.pdb
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.Logging.pdb
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.Logging.xml
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.Tokens.pdb
+C:\My Product\EkartAPI\bin\Microsoft.IdentityModel.Tokens.xml
+C:\My Product\EkartAPI\bin\Microsoft.Owin.xml
+C:\My Product\EkartAPI\bin\Microsoft.Owin.Security.xml
+C:\My Product\EkartAPI\bin\Microsoft.Owin.Security.Cookies.xml
+C:\My Product\EkartAPI\bin\Microsoft.Owin.Security.Jwt.xml
+C:\My Product\EkartAPI\bin\Microsoft.Owin.Security.OAuth.xml
+C:\My Product\EkartAPI\bin\System.IdentityModel.Tokens.Jwt.pdb
+C:\My Product\EkartAPI\bin\System.IdentityModel.Tokens.Jwt.xml
+C:\My Product\EkartAPI\bin\EntityFramework.dll
+C:\My Product\EkartAPI\bin\EntityFramework.SqlServer.dll
+C:\My Product\EkartAPI\bin\EntityFramework.xml
+C:\My Product\EkartAPI\bin\EntityFramework.SqlServer.xml
+C:\My Product\EkartAPI\obj\Debug\EkartAPI.csproj.AssemblyReference.cache
